@@ -22,7 +22,7 @@ categories = ["command-line-utilities", "development-tools"]
 worklog-core = { path = "crates/worklog-core" }
 
 # --- date / time ---
-jiff = { version = "0.2", features = ["serde"] }
+jiff = { version = "1.0", features = ["serde"] }
 
 # --- serialization ---
 serde = { version = "1", features = ["derive"] }
